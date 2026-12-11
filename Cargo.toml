@@ -1,0 +1,11 @@
+[package]
+name = "dual-control-lock"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+lock-core = { path = "core" }
+
+[workspace]
+members = ["core", "xtask"]
